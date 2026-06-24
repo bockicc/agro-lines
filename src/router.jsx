@@ -1,4 +1,4 @@
-import { createBrowserRouter } from 'react-router-dom';
+import { createHashRouter } from 'react-router-dom';
 import Home from './pages/Home';
 import Products from './pages/Products';
 import ProductCategory from './pages/ProductCategory';
@@ -8,7 +8,7 @@ import About from './pages/About';
 import Contact from './pages/Contact';
 import NotFound from './pages/NotFound';
 
-export const router = createBrowserRouter([
+export const router = createHashRouter([
   { path: '/', element: <Home />, errorElement: <NotFound /> },
   { path: '/products', element: <Products /> },
   { path: '/products/standard-chains', element: <ProductCategory datasetKey="standard-chains" /> },
