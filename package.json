@@ -1,6 +1,5 @@
 {
   "name": "agro-lines-redesign",
-  "homepage": "https://bockicc.github.io/agro-lines/",
   "private": true,
   "version": "1.0.0",
   "type": "module",
@@ -8,9 +7,7 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
-    "deploy": "gh-pages -d dist",
-    "predeploy": "npm run build"
+    "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0"
   },
   "dependencies": {
     "lucide-react": "^0.294.0",
