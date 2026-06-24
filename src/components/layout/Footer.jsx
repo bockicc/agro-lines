@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { Mail, Phone, MapPin, Facebook, Instagram, ArrowUpRight } from 'lucide-react';
 import { company } from '../../data/company';
 import { productNavGroups } from '../../data/navigation';
+import logoSvg from '../../assets/logo/m-logo.svg';
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -13,7 +14,7 @@ export default function Footer() {
           <div>
             <div className="flex items-center gap-3 mb-4">
               <img
-                src="/m-logo.svg"
+                src={logoSvg}
                 alt="Agro Line"
                 className="h-12 md:h-16 w-auto"
               />

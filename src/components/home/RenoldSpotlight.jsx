@@ -3,6 +3,7 @@ import Button from '../ui/Button';
 import Badge from '../ui/Badge';
 import SectionHeading from '../ui/SectionHeading';
 import Container from '../ui/Container';
+import spotlightImg from '../../assets/images/home/sl-pocetna.png';
 
 const points = [
   {
@@ -56,7 +57,7 @@ export default function RenoldSpotlight() {
           <div className="relative">
             <div className="aspect-[4/3] rounded-2xl overflow-hidden bg-brand-blue-100">
               <img 
-                src="/sl-pocetna.png" 
+                src={spotlightImg} 
                 alt="Renold Zvanični distributer" 
                 className="w-full h-full object-cover rounded-xl shadow-lg"
               />

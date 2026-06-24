@@ -3,24 +3,27 @@ import { Link } from 'react-router-dom';
 import Card from '../ui/Card';
 import Container from '../ui/Container';
 import SectionHeading from '../ui/SectionHeading';
+import standardTeaser from '../../assets/images/products/standard/slika2.jpg';
+import renoldTeaser from '../../assets/images/products/renold/slika2.jpg';
+import agriculturalTeaser from '../../assets/images/products/agricultural/pljplanci.jpg';
 
 const categories = [
   {
     title: 'Standardni lanci',
     description: 'DIN 8187, ANSI 8188 i lanci za prikolice za industrijski prenos snage.',
-    image: '/stan-lanci/slika2.jpg',
+    image: standardTeaser,
     href: '/products/standard-chains',
   },
   {
     title: 'RENOLD LTD proizvodi',
     description: 'Ravna lamela, sa dodacima, šuplja osovina, pločasti i zupčasti lanci.',
-    image: '/ltd-lanci/slika2.jpg',
+    image: renoldTeaser,
     href: '/products/renold',
   },
   {
     title: 'Poljoprivredni lanci',
     description: 'Pogonski, transportni i kombajnerski lanci izrađeni za zahtevne poljoprivredne uslove.',
-    image: '/pljplanci.jpg',
+    image: agriculturalTeaser,
     href: '/products/agricultural-chains',
   },
 ];

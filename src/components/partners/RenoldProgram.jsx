@@ -1,5 +1,6 @@
 import { CheckCircle } from 'lucide-react';
 import Badge from '../ui/Badge';
+import renoldLogo from '../../assets/partners/renold.jpg';
 
 const benefits = [
   'Originalni RENOLD delovi sa punom garancijom proizvođača',
@@ -13,7 +14,7 @@ export default function RenoldProgram() {
     <div className="bg-white rounded-2xl border border-neutral-200 p-8 md:p-12">
       <div className="flex flex-wrap items-start gap-4 mb-6">
         <img
-          src="/renold.jpg"
+          src={renoldLogo}
           alt="RENOLD logo"
           className="h-12 w-auto inline-block mr-4"
         />

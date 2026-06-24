@@ -1,6 +1,7 @@
 import { ArrowUpRight } from 'lucide-react';
 import Button from '../ui/Button';
 import Container from '../ui/Container';
+import teaserImg from '../../assets/images/home/sl-pocetna2.png';
 
 export default function AboutTeaser() {
   return (
@@ -9,7 +10,7 @@ export default function AboutTeaser() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           <div className="aspect-[4/3] rounded-2xl overflow-hidden bg-brand-blue-100">
             <img
-              src="/sl-pocetna2.png"
+              src={teaserImg}
               alt="Agro Line skladište i tim"
               className="w-full h-full object-cover rounded-xl shadow-lg"
               loading="lazy"

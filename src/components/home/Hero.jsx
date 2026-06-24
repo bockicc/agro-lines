@@ -1,11 +1,12 @@
 import Button from '../ui/Button';
+import heroImage from '../../assets/images/hero/hero-industrial.jpg';
 
 export default function Hero() {
   return (
     <section className="relative bg-brand-blue-900 overflow-hidden">
       <div className="absolute inset-0">
         <img
-          src="/src/assets/images/hero/hero-industrial.jpg"
+          src={heroImage}
           alt="Industrijski lanci i mašine"
           className="w-full h-full object-cover opacity-30"
           loading="eager"

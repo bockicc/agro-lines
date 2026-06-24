@@ -5,6 +5,7 @@ import { cn } from '../../lib/cn';
 import Button from '../ui/Button';
 import MobileMenu from './MobileMenu';
 import { productNavGroups, navItems } from '../../data/navigation';
+import logoSvg from '../../assets/logo/m-logo.svg';
 
 export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -20,7 +21,7 @@ export default function Navbar() {
         <nav className="max-w-7xl mx-auto px-6 md:px-10 h-20 flex items-center justify-between">
           <Link to="/" className="flex items-center gap-3">
             <img
-              src="/m-logo.svg"
+              src={logoSvg}
               alt="Agro Line"
               className="h-12 md:h-16 w-auto"
             />
